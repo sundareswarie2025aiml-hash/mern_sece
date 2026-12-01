@@ -1,0 +1,9 @@
+print(1)
+print(12)
+print(2)
+nodejs don't have intrepeter
+event loop
+setTimeout() runs a callback once, after the specified delay.
+setInterval() runs a callback repeatedly at the specified interval until stopped.
+modules are functionality 
+custom buliding modules  are os , fs(filesystem)(->add, delete, update), path, http
